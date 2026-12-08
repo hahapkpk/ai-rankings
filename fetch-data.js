@@ -1,4 +1,11 @@
 /**
+ * [INPUT]: Puppeteer 无头页。站点为 OpenRouter rankings 与 /api/frontend/models、Vals AI SWE-bench、Arena 文本榜、TERMS-Bench 四档 regime。
+ * [OUTPUT]: data/latest-snapshot.json 承载 version、fetchedAt 与四源正文。data/meta.json 承载 lastUpdated 与各源 status、itemCount。
+ * [POS]: 根级抓取成员，处于 build-page.js 上游。npm run fetch 与工作流 update-and-deploy 在安装依赖后调用本文件。与构建器无 require 关系，只经 data/ 交接。
+ * [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+ */
+
+/**
  * AI Rankings Data Fetcher v3
  * 
  * Strategy overhaul:
