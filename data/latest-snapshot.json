@@ -1,11 +1,11 @@
 {
   "version": "3.0",
-  "fetchedAt": "2026-12-10T21:41:48.385Z",
+  "fetchedAt": "2026-12-11T05:30:06.147Z",
   "sources": {
     "openrouter": {
       "leaderboard": {},
       "topModels": [],
-      "fetchedAt": "2026-12-10T21:41:48.386Z",
+      "fetchedAt": "2026-12-11T05:30:06.148Z",
       "error": "Navigation timeout of 30000 ms exceeded"
     },
     "valsai": {
@@ -1684,11 +1684,11 @@
         }
       ],
       "method": "table",
-      "fetchedAt": "2026-12-10T21:42:32.008Z"
+      "fetchedAt": "2026-12-11T05:30:49.232Z"
     },
     "arena": {
       "textLeaderboard": [],
-      "fetchedAt": "2026-12-10T21:42:56.480Z"
+      "fetchedAt": "2026-12-11T05:31:14.838Z"
     },
     "terms": {
       "main": {
@@ -2013,7 +2013,7 @@
           ]
         ]
       },
-      "fetchedAt": "2026-12-10T21:42:56.481Z"
+      "fetchedAt": "2026-12-11T05:31:14.839Z"
     }
   }
 }
