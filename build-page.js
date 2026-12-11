@@ -1,4 +1,11 @@
 /**
+ * [INPUT]: 同目录 index.html 作为模板。data/latest-snapshot.json 作为四源快照。时间按 Asia/Shanghai 格式化。
+ * [OUTPUT]: 回写 index.html。可见「数据获取时间」换成快照时刻。OpenRouter leaderboard 写入匹配到的 tbody。head 写入 meta data-updated。
+ * [POS]: 根级构建成员，位于 fetch-data.js 下游、GitHub Pages 上游。npm run build 与工作流在抓取之后调用本文件。Vals、Arena、TERMS 的条目数在此写入日志，其表体留在模板内。
+ * [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+ */
+
+/**
  * AI Rankings Page Builder v2
  * 
  * Reads the base HTML template and latest snapshot data,
