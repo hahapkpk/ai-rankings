@@ -1,3 +1,7 @@
+# [INPUT]: cron 0 0、0 6、0 12（北京时间 08:00、14:00、20:00），workflow_dispatch，以及 main 上 index.html 与 data/** 的 push。运行于 ubuntu-latest、Node 22。
+# [OUTPUT]: 依次执行 fetch-data.js 与 build-page.js。有 diff 时提交 index.html 与 data/ 并 push。artifact 部署到 environment github-pages。
+# [POS]: .github/workflows 下的更新部署工作流。串联根目录抓取器与构建器，再发布静态站。concurrency 组为 pages。
+# [PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
 name: Update AI Rankings
 
 on:

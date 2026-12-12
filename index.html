@@ -1,3 +1,9 @@
+<!--
+[INPUT]: 静态模板。build-page.js 写入可见时间戳、OpenRouter 表体与 meta data-updated。浏览器每 30 分钟请求 data/meta.json。
+[OUTPUT]: 中文仪表盘。主题为 dark、light、warm、forest、ocean、cyber。源面板为 openrouter、valsai、arena、terms。
+[POS]: 根级展示成员，GitHub Pages 入口。抓取结果落在 data/。本文件由构建器回写，并由浏览器直接打开。#updateTime 与新鲜度来自 meta.json。
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+-->
 <!DOCTYPE html>
 <html lang="zh-CN" data-theme="dark">
 <head>
