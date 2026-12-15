@@ -1,12 +1,12 @@
 {
   "version": "3.0",
-  "fetchedAt": "2026-12-15T09:42:30.053Z",
+  "fetchedAt": "2026-12-15T17:59:05.272Z",
   "sources": {
     "openrouter": {
       "leaderboard": {},
       "topModels": [],
-      "fetchedAt": "2026-12-15T09:42:30.054Z",
-      "error": "API fetch failed: [object Object]"
+      "fetchedAt": "2026-12-15T17:59:05.273Z",
+      "error": "Navigation timeout of 30000 ms exceeded"
     },
     "valsai": {
       "swebench": [
@@ -1684,11 +1684,11 @@
         }
       ],
       "method": "table",
-      "fetchedAt": "2026-12-15T09:42:45.956Z"
+      "fetchedAt": "2026-12-15T17:59:48.682Z"
     },
     "arena": {
       "textLeaderboard": [],
-      "fetchedAt": "2026-12-15T09:43:10.167Z"
+      "fetchedAt": "2026-12-15T18:00:11.130Z"
     },
     "terms": {
       "main": {
@@ -2013,7 +2013,7 @@
           ]
         ]
       },
-      "fetchedAt": "2026-12-15T09:43:10.168Z"
+      "fetchedAt": "2026-12-15T18:00:11.131Z"
     }
   }
 }
